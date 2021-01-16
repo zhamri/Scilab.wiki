@@ -8,7 +8,8 @@ $ jupyter notebook
 ## Install octave kernel
 
 ```
-pip3 install octave_kernel
+$ pip3 install octave_kernel
+$ python3 -m octave_kernel.check
 ```
 
 ## References:
