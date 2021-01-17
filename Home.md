@@ -5,5 +5,5 @@ Welcome to the Scilab wiki!
 
 ## Open Scilab
 ```
-/Applications/scilab-branch-6.1.app/Contents/MacOS/Scilab
+/Applications/scilab-branch-6.1.app/Contents/MacOS/scilab
 ```
