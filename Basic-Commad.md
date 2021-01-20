@@ -27,3 +27,24 @@ Clear variable(s)
 
 --> clear
 ```
+
+Multiple assignments can be done by using the comma (,) operator. (;) operator will not display the result on screen.
+```
+--> x=1, y=2, z=3
+ x  = 
+
+   1.
+ y  = 
+
+   2.
+ z  = 
+
+   3.
+
+--> x=1; y=2; z=3
+ z  = 
+
+   3.
+
+--> x=1; y=2; z=3;
+```
