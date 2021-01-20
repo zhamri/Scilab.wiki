@@ -6,6 +6,31 @@ exec('Gui_HelloWorld.sce', -1)
 exec('/Users/zhamri/Documents/ScilabProject/Gui_HelloWorld.sce', -1)
 ```
 
+Working with directory
+```
+--> pwd
+ ans  =
+
+  "/Users/zhamri/Documents/ScilabProject"
+
+--> mkdir test1
+ ans  =
+
+   1.
+
+--> ls
+ ans  =
+
+  "Gui_HelloWorld.sce"                          
+  "data.txt"                                           
+  "test1"                                                
+
+--> cd test1
+ ans  =
+
+  "/Users/zhamri/Documents/ScilabProject/test1"
+```
+
 Clear variable(s)
 ```
 --> x = 4
